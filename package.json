@@ -1,0 +1,41 @@
+{
+  "name": "tictactoe-fullstack",
+  "version": "1.0.0",
+  "description": "Full-stack Tic Tac Toe game deployed on AWS EC2 with LAMP stack",
+  "main": "index.html",
+  "scripts": {
+    "test": "echo \"No tests specified\""
+  },
+  "keywords": [
+    "tic-tac-toe",
+    "game",
+    "fullstack",
+    "php",
+    "mysql",
+    "aws",
+    "ec2",
+    "lamp"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/tictactoe-fullstack"
+  },
+  "technologies": {
+    "frontend": [
+      "HTML5",
+      "CSS3",
+      "JavaScript (ES6+)"
+    ],
+    "backend": [
+      "PHP 7.4+",
+      "MySQL 8.0+"
+    ],
+    "infrastructure": [
+      "AWS EC2",
+      "Ubuntu 22.04",
+      "Apache 2.4"
+    ]
+  }
+}
