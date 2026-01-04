@@ -2,7 +2,7 @@
 // Database configuration
 define('DB_HOST', 'localhost');
 define('DB_USER', 'tictactoe_user');
-define('DB_PASS', '');
+define('DB_PASS', 'Root@1234');
 define('DB_NAME', 'tictactoe_db');
 
 // Create connection

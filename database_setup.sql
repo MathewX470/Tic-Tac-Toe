@@ -17,7 +17,7 @@ CREATE TABLE IF NOT EXISTS game_results (
 
 -- Create user and grant privileges
 -- Note: Replace 'your_password_here' with a strong password
-CREATE USER IF NOT EXISTS 'tictactoe_user'@'localhost' IDENTIFIED BY 'your_password_here';
+CREATE USER IF NOT EXISTS 'tictactoe_user'@'localhost' IDENTIFIED BY 'Root@1234';
 GRANT SELECT, INSERT ON tictactoe_db.* TO 'tictactoe_user'@'localhost';
 FLUSH PRIVILEGES;
 
